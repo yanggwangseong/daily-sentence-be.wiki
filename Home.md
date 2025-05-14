@@ -25,7 +25,7 @@
 - winston + Console transport stdout 출력 → CloudWatch/Loki 연동
 
 ## Code level
-
+- Layered Architecture
 - Response 설계 (성공, 실패)
 - Swagger 추가
 - 테스트 하기 좋은 코드로 리팩토링
